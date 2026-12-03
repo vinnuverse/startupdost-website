@@ -573,3 +573,73 @@ nav .nav-cta:hover{background:#ff5938;color:#171717}
  .footer-bottom{flex-wrap:wrap;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+/* Hero cleanup: remove orbit and prevent mobile artwork/text collisions */
+.art-orbit{display:none!important}
+@media(max-width:680px){
+  .editorial-hero{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    min-height:0;
+    padding-top:18px;
+    padding-bottom:26px;
+    gap:0;
+    overflow:hidden;
+  }
+  .hero-meta{width:100%}
+  .hero-title-wrap{
+    position:relative;
+    z-index:2;
+    width:100%;
+    padding-top:48px;
+  }
+  .hero-title-wrap h1{
+    max-width:100%;
+    font-size:clamp(58px,14vw,82px);
+    line-height:.9;
+  }
+  .hero-aside{
+    position:relative;
+    inset:auto;
+    width:100%;
+    max-width:360px;
+    margin-top:28px;
+    display:grid;
+    grid-template-columns:52px 1fr;
+    gap:10px 14px;
+  }
+  .hero-aside p{
+    grid-column:1/-1;
+    max-width:340px;
+    margin:0 0 5px;
+    font-size:14px;
+    line-height:1.55;
+  }
+  .hero-aside>span{font-size:8px}
+  .hero-art{
+    position:relative;
+    inset:auto;
+    flex:0 0 auto;
+    width:min(78vw,310px);
+    height:min(78vw,310px);
+    margin:34px auto 30px;
+    transform:none;
+  }
+  .art-words{
+    font-size:clamp(42px,10vw,54px);
+    line-height:.84;
+    letter-spacing:-.07em;
+    transform:none;
+  }
+  .art-stamp{top:22px;left:25px}
+  .art-caption{right:22px;bottom:24px;font-size:7px}
+  .hero-bottom{
+    position:relative;
+    inset:auto;
+    width:100%;
+    margin-top:8px;
+    padding-top:14px;
+  }
+}
