@@ -48,3 +48,49 @@ nav .nav-cta,.button-primary{background:#24583e}
 .email-link,.social-link{color:#24583e}
 @media(max-width:900px){.hero{min-height:0;padding-block:55px}.section{padding-block:65px}}
 @media(max-width:640px){.hero{padding-block:48px 45px}.hero-visual{height:285px}.section{padding-block:55px}.page-hero{padding-block:58px 32px}.cta-section{padding:30px 23px;margin-bottom:55px}.service-card{min-height:215px}}
+
+/* StartupDost brand palette: black, violet, white and lime — light theme */
+:root{--paper:#ffffff;--white:#ffffff;--ink:#000000;--muted:#55515f;--green:#7e3bed;--green-dark:#5c25bd;--mint:#f1eaff;--line:#e8e3ef;--coral:#7e3bed}
+body{background:#fff;color:#000}
+.site-header{background:rgba(255,255,255,.96);border-bottom:1px solid #ece8f1}
+.brand-symbol{background:#7e3bed;color:#fff}
+.brand-accent,nav a:hover,nav a.active{color:#7e3bed}
+nav{color:#37313f}
+nav .nav-cta,.button-primary{background:#7e3bed;color:#fff}
+nav .nav-cta:hover,.button-primary:hover{background:#5c25bd}
+.hero h1 em,.page-hero h1 em,h2 em{color:#7e3bed}
+.eyebrow,.card-index,.card-link,.email-link,.social-link{color:#7e3bed}
+.eyebrow-dot{background:#c6ff34}
+.hero-visual{background:#f1eaff;border:1px solid #e4d8fa;color:#32145f}
+.visual-core{background:#7e3bed;color:#fff;box-shadow:0 15px 45px #7e3bed30}
+.visual-orbit{border-color:#b99bea}
+.visual-note{background:#fff;color:#000}
+.visual-note b,.card-icon{color:#7e3bed}
+.ticker{background:#000;color:#fff}
+.ticker i{color:#c6ff34}
+.service-card{background:#fff;border:1px solid #e8e3ef}
+.service-card:nth-child(3n+2),.card-featured{background:#f4efff}
+.service-card:hover{border-color:#7e3bed;box-shadow:0 12px 30px #7e3bed12}
+.band-section{background:#000;color:#fff}
+.band-inner .eyebrow{color:#c6ff34}
+.band-inner h2 em{color:#c6ff34}
+.process-grid article{border-top:2px solid #c6ff34}
+.process-grid article>span,.value-grid article>span{color:#7e3bed}
+.cta-section,.soft-section{background:#f1eaff}
+.cta-section h2 em{color:#7e3bed}
+.footer{background:#f7f5fa}
+.footer-links a:hover,.footer-bottom a:hover{color:#7e3bed}
+.detail-grid article{background:#fff;border-color:#e8e3ef}
+.detail-grid article:nth-child(3n+2){background:#f4efff}
+.value-grid article{border-top:2px solid #c6ff34}
+.work-card{background:#fff;border-color:#e8e3ef}
+.art-brand{background:#f1eaff;color:#32145f}
+.art-brand strong em,.art-growth strong em{color:#7e3bed}
+.art-web{background:#f7f5fa;color:#000}
+.art-web strong em{color:#7e3bed}
+.art-growth{background:#f1eaff;color:#32145f}
+.contact-form{background:#fff;border-color:#e8e3ef;box-shadow:0 14px 40px #7e3bed0d}
+.contact-form input,.contact-form select,.contact-form textarea{background:#fcfbfe;border-color:#e8e3ef}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:#7e3bed}
+.button-light{background:#c6ff34;color:#000}
+@media(max-width:640px){nav{background:#fff;border-bottom-color:#e8e3ef}.menu-toggle{border-color:#e8e3ef;background:#fff}.menu-toggle span{background:#000}}
