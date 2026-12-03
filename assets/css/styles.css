@@ -1149,3 +1149,8 @@ canvas.hero-particles{position:absolute!important;inset:0!important;width:100%!i
   }
   .sd-cursor-ring { display:none!important; }
 }
+
+
+/* Simple native cursor: remove all custom cursor artwork and effects. */
+.sd-cursor,.sd-cursor-ring{display:none!important}
+body,body *,body.cursor-ready,body.cursor-ready a,body.cursor-ready button,body.cursor-ready select,body.cursor-ready input,body.cursor-ready textarea{cursor:auto!important}
