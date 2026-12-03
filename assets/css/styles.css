@@ -163,7 +163,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 
 /* Ads Pixels-inspired visual refresh for StartupDost */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{
   --paper:#f7f7fb;--white:#fff;--ink:#15132a;--muted:#626078;
   --green:#6038e8;--green-dark:#24165d;--mint:#eeeaff;--line:#e5e2f0;--coral:#ff6b4a;
