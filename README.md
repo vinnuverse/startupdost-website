@@ -10,8 +10,8 @@ A responsive, static multi-page website for StartupDost.
 - `contact.html` — Contact form
 
 ## Design system
-- Light, warm neutral background with forest-green primary accents and a restrained coral highlight.
-- DM Sans body text and Manrope headings.
+- Warm off-white background with charcoal, coral, lime and lilac accents.
+- DM Sans body text and Space Grotesk headings.
 - 17px desktop body text, comfortable line-height, responsive heading sizes, visible keyboard focus, and reduced-motion support.
 - No custom cursor or pointer replacement.
 
