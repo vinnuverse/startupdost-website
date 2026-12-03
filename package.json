@@ -1,0 +1,15 @@
+{
+  "name": "startupdost-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hand-crafted multi-page website for StartupDost",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-site.mjs",
+    "check:js": "node --check assets/js/main.js",
+    "check:all": "npm run check && npm run check:js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
