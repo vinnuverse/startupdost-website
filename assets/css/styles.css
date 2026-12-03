@@ -690,3 +690,32 @@ nav .nav-cta:hover{background:#ff5938;color:#171717}
   .hero-art{width:290px;height:290px;right:0;top:195px}
   .hero-aside{margin-top:26px;width:330px}
 }
+
+
+/* Hero artwork tagline: centered, level and easier to read */
+.art-caption{
+  left:50%;
+  right:auto;
+  bottom:38px;
+  width:max-content;
+  max-width:80%;
+  transform:translateX(-50%) rotate(-8deg);
+  text-align:center;
+  font-size:10px;
+  line-height:1.6;
+  letter-spacing:1.05px;
+  font-weight:800;
+  color:#171717;
+}
+@media(max-width:680px){
+  .art-caption{
+    left:50%;
+    right:auto;
+    bottom:22px;
+    max-width:84%;
+    transform:translateX(-50%);
+    font-size:8px;
+    line-height:1.55;
+    letter-spacing:.8px;
+  }
+}
