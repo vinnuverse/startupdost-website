@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const pages = ["index.html", "about.html", "services.html", "work.html", "contact.html"];
+const pages = ["index.html", "about.html", "services.html", "work.html", "contact.html", "marketing-agency-ahmedabad.html"];
 const errors = [];
 
 async function load(relativePath) {
