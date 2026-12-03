@@ -94,3 +94,69 @@ nav .nav-cta:hover,.button-primary:hover{background:#5c25bd}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:#7e3bed}
 .button-light{background:#c6ff34;color:#000}
 @media(max-width:640px){nav{background:#fff;border-bottom-color:#e8e3ef}.menu-toggle{border-color:#e8e3ef;background:#fff}.menu-toggle span{background:#000}}
+
+
+/* Refined StartupDost direction: royal green, warm neutrals and softer typography */
+:root{
+  --paper:#faf9f5;
+  --white:#ffffff;
+  --ink:#18251e;
+  --muted:#626d64;
+  --green:#397454;
+  --green-dark:#193f2e;
+  --mint:#e6eee5;
+  --line:#e1e5dc;
+  --coral:#d98f86;
+  --body:"Plus Jakarta Sans",Arial,sans-serif;
+  --display:"Outfit","Plus Jakarta Sans",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7}
+.site-header{background:rgba(250,249,245,.96);border-bottom-color:#e6e7df}
+.brand-symbol{background:var(--green);border-radius:10px}
+.brand-accent,nav a:hover,nav a.active{color:var(--green)}
+nav{color:#4d5a50}
+nav .nav-cta,.button-primary{background:var(--green);color:#fff}
+nav .nav-cta:hover,.button-primary:hover{background:var(--green-dark)}
+.hero h1,.page-hero h1{font-family:var(--display);font-weight:650;letter-spacing:-3.2px;line-height:1.08}
+.hero h1 em,.page-hero h1 em,h2 em{color:var(--green)}
+.eyebrow,.card-index,.card-link,.email-link,.social-link{color:var(--green)}
+.eyebrow-dot{background:var(--coral)}
+.hero-visual{background:#e6eee5;border-color:#d8e3d6;color:var(--green-dark)}
+.visual-core{background:var(--green);box-shadow:0 15px 45px #193f2e24}
+.visual-orbit{border-color:#9eb7a2}
+.visual-note{background:#fff;color:var(--ink)}
+.visual-note b,.card-icon{color:var(--coral)}
+.ticker{background:var(--green-dark);color:#fff}
+.ticker i{color:#e9b9b0}
+.service-card{background:#fff;border-color:var(--line)}
+.service-card:nth-child(3n+2),.card-featured{background:#edf2eb}
+.service-card:hover{border-color:#8aaa92;box-shadow:0 12px 30px #193f2e10}
+.band-section{background:var(--green-dark);color:#fff}
+.band-inner .eyebrow{color:#e8b9b0}
+.band-inner h2 em{color:#cbdcc9}
+.process-grid article{border-top:2px solid #cbdcc9}
+.process-grid article>span,.value-grid article>span{color:var(--coral)}
+.cta-section{background:#f3e7e3}
+.cta-section h2 em{color:var(--green)}
+.soft-section{background:#edf2eb}
+.footer{background:#eef0e9}
+.footer-links a:hover,.footer-bottom a:hover{color:var(--green)}
+.detail-grid article{background:#fff;border-color:var(--line)}
+.detail-grid article:nth-child(3n+2){background:#edf2eb}
+.value-grid article{border-top:2px solid #cbdcc9}
+.work-card{background:#fff;border-color:var(--line)}
+.art-brand{background:#e6eee5;color:#193f2e}
+.art-brand strong em,.art-growth strong em{color:var(--coral)}
+.art-web{background:#f3e7e3;color:#193f2e}
+.art-web strong em{color:var(--green)}
+.art-growth{background:#edf2eb;color:#193f2e}
+.contact-form{background:#fff;border-color:var(--line);box-shadow:0 14px 40px #193f2e0a}
+.contact-form input,.contact-form select,.contact-form textarea{background:#fcfcf9;border-color:#dfe5dc}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--coral)}
+.button-light{background:#fff;color:var(--green-dark)}
+@media(max-width:640px){
+  nav{background:var(--paper);border-bottom-color:var(--line)}
+  .menu-toggle{border-color:var(--line);background:#fff}
+  .menu-toggle span{background:var(--ink)}
+  .hero h1,.page-hero h1{letter-spacing:-2.4px}
+}
