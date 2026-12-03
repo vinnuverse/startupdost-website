@@ -34,30 +34,7 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealTargets.forEach(element => revealObserver.observe(element));
 }
 
-// Custom StartupDost cursor: horned pointer while exploring; head + ring on click.
-if (window.matchMedia("(pointer:fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const cursor = document.createElement("span");
-  cursor.className = "sd-cursor";
-  cursor.setAttribute("aria-hidden", "true");
-  document.body.append(cursor);
-  let clickTimer;
-  document.addEventListener("mousemove", event => {
-    cursor.style.left = event.clientX + "px";
-    cursor.style.top = event.clientY + "px";
-    document.body.classList.add("cursor-ready");
-  }, { passive: true });
-  document.addEventListener("mousedown", () => {
-    document.body.classList.add("cursor-click");
-    clearTimeout(clickTimer);
-    clickTimer = setTimeout(() => document.body.classList.remove("cursor-click"), 520);
-  });
-  document.addEventListener("mouseup", () => {
-    clearTimeout(clickTimer);
-    clickTimer = setTimeout(() => document.body.classList.remove("cursor-click"), 220);
-  });
-  document.addEventListener("mouseleave", () => document.body.classList.remove("cursor-ready"));
-  document.addEventListener("mouseenter", () => document.body.classList.add("cursor-ready"));
-}
+// Use the browser's native cursor for a clean, accessible experience.
 
 // Small tilt on the portfolio cards for a tactile, dimensional feel.
 if (window.matchMedia("(pointer:fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
