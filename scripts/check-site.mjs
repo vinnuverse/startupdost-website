@@ -18,7 +18,7 @@ for(const page of pages){
  if(!/<main\b[^>]*id=["']main-content["']/i.test(html))errors.push(page+": missing main landmark");
  if(!/href=["']#main-content["']/.test(html))errors.push(page+": missing skip link");
  if(!/<title>[^<]{10,}<\/title>/i.test(html))errors.push(page+": missing or short page title");
- if(!/<meta\s+name=["']description["']\s+content=["'][^"']{70,}["']/i.test(html))errors.push(page+": missing or short meta description");
+ if(!/<meta\s+name=["']description["']\s+content=["'][^"]{70,}["']/i.test(html))errors.push(page+": missing or short meta description");
  const canonical=html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);
  if(!canonical||!canonical[1].startsWith("https://www.startupdost.online/"))errors.push(page+": missing or invalid canonical URL");
  if(!/name=["']robots["'][^>]*content=["']index,follow/i.test(html))errors.push(page+": missing index/follow robots directive");
